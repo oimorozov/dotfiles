@@ -1,0 +1,16 @@
+font-feature=-calt
+font-feature=-liga
+font-feature=-dlig
+font-family=JetBrains Mono
+font-style=Medium
+font-size=16
+macos-titlebar-proxy-icon=hidden
+term=xterm-256color
+#theme=Catppuccin Mocha
+#background=#000000
+#cursor-text=#000000
+#selection-foreground=#000000
+theme=TokyoNight Night
+background-opacity=0.85
+background-opacity-cells=true
+background-blur=48
