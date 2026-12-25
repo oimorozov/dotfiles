@@ -1,0 +1,12 @@
+require("config.editor")
+
+require("plugins.tokyonight")
+require("plugins.smear-cursor")
+require("plugins.which-key")
+require("plugins.nvim-web-devicons")
+require("plugins.nvim-tree")
+require("plugins.lualine")
+require("plugins.telescope")
+require("plugins.blink-cmp")
+require("plugins.lsp")
+require("plugins.nvim-treesitter")
