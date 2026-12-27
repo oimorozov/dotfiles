@@ -9,6 +9,9 @@ require("tokyonight").setup({
         floats = "transparent",
     },
     on_colors = function(c)
+        c.bg = "#000000"
+        c.bg_dark = c.bg
+        c.bg_popup = c.bg
         c.bg_statusline = c.none
     end,
 })
