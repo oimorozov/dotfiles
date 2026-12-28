@@ -1,8 +1,8 @@
 vim.pack.add({ "https://github.com/nvim-lualine/lualine.nvim" }, { confirm = false, load = true })
 
-local c = require("tokyonight.colors").setup()
+local c = require("catppuccin.palettes").get_palette("mocha")
 local function section(fg)
-    return { fg = fg, bg = c.bg_statusline }
+    return { fg = fg, bg = "NONE" }
 end
 
 require("lualine").setup({
@@ -10,12 +10,12 @@ require("lualine").setup({
         theme = {
             normal = {
                 a = section(c.green),
-                b = section(c.fg_dark),
-                c = section(c.fg),
-                y = section(c.comment),
-                z = section(c.fg),
+                b = section(c.subtext0),
+                c = section(c.text),
+                y = section(c.overlay1),
+                z = section(c.text),
             },
-            inactive = { c = section(c.comment) },
+            inactive = { c = section(c.overlay1) },
         },
         icons_enabled = false,
         globalstatus = true,

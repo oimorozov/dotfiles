@@ -1,6 +1,6 @@
 require("config.editor")
 
-require("plugins.tokyonight")
+require("plugins.catppuccin")
 require("plugins.smear-cursor")
 require("plugins.which-key")
 require("plugins.nvim-web-devicons")

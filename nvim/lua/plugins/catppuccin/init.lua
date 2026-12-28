@@ -4,14 +4,22 @@ vim.pack.add({
 
 require("catppuccin").setup({
     flavour = "mocha",
-    transparent_background = vim.env.TERM_PROGRAM == "ghostty",
+    transparent_background = true,
+    float = { transparent = true },
+    styles = { comments = {} },
     color_overrides = {
         mocha = {
             base = "#000000",
-            mantle = "#0D0D14",
-            crust = "#08080C",
+            mantle = "#000000",
+            crust = "#000000",
         },
     },
+    custom_highlights = function(c)
+        return {
+            WinSeparator = { fg = c.surface0 },
+            NvimTreeWinSeparator = { link = "WinSeparator" },
+        }
+    end,
 })
 
 vim.cmd.colorscheme("catppuccin-mocha")
