@@ -10,6 +10,6 @@ theme=Catppuccin Mocha
 background=#000000
 cursor-text=#000000
 selection-foreground=#000000
-background-opacity=0.9
+background-opacity=0.8
 background-opacity-cells=true
 background-blur=48
