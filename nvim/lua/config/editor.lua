@@ -45,7 +45,7 @@ end
 opt.guicursor = "a:block,i:ver25"
 opt.cursorline = true
 opt.cursorlineopt = "number"
-opt.number = false
+opt.number = true 
 opt.relativenumber = false
 opt.signcolumn = "yes"
 opt.termguicolors = true
